@@ -1,0 +1,63 @@
+Project description
+
+The Flame Alarm System is an Arduino-based fire detection and alert project. It uses a flame sensor module to detect infrared radiation emitted by a flame.
+When a flame is detected, the Arduino activates the buzzer and onboard LED. The LCD displays a warning message.
+The alarm remains activated until the reset push button is pressed.
+
+Components used in the experiment and Component	Purpose
+Arduino UNO R4 Minima	Main controller
+Flame sensor module	Flame detection
+Active buzzer	Audible warning
+Push button	Alarm reset
+16×2 LCD with I2C adapter	System status display
+Breadboard	Circuit assembly
+Jumper wires	Electrical connections
+USB Type-C cable	Programming and power
+
+
+Working principle
+
+The flame sensor detects infrared radiation emitted by a flame.
+1. The flame sensor continuously monitors infrared radiation.
+2. When a flame is detected, the sensor sends a digital LOW signal.
+3. Arduino reads the digital signal.
+4. The microcontroller activates the onboard LED and buzzer.
+5. The LCD displays:
+FLAME DETECTED
+
+RESET REQUIRED
+6. The alarm remains ON even if the flame disappears. This is called a latched alarm.
+7. When the reset push button is pressed, the alarm is cleared and the system returns to normal monitoring.
+Experimental procedure
+1. Place the Arduino on the breadboard setup.
+2. Connect the flame sensor module.
+3. Connect the active buzzer.
+4. Connect the reset push button using the specified external pull-up arrangement.
+5. Connect the LCD through its I2C interface.
+6. Open Arduino IDE.
+7. Install the hd44780 library if required.
+8. Upload the program to Arduino UNO R4 Minima.
+9. Observe the LCD in normal conditions.
+10. Carefully test the flame sensor using a small flame at a safe distance, with appropriate fire precautions.
+11. Observe the alarm response.
+12. Press the reset button and check whether the system returns to normal monitoring.
+Expected experimental observations and experimental condition	Expected output
+No flame	LCD displays No Flame
+Flame detected	LCD displays FLAME DETECTED
+Alarm activated	Buzzer and onboard LED ON
+Flame removed	Alarm remains ON
+Reset button pressed	Alarm OFF; normal monitoring resumes
+
+
+Applications
+- Basic fire detection systems.
+- Fire safety demonstrations.
+- Industrial safety monitoring concepts.
+- Electronic alarm systems.
+- Embedded safety applications.
+Conclusion
+
+The Flame Alarm System demonstrates the implementation of a basic flame detection and alarm mechanism using an Arduino microcontroller.
+The experiment provides practical knowledge of digital sensor interfacing, conditional control, latched alarm logic and push-button reset operation. 
+It illustrates how embedded systems can be used to develop basic safety monitoring applications.
+
